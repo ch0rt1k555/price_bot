@@ -1,0 +1,7 @@
+aiogram>=3.13,<4
+aiohttp-socks>=0.9
+playwright>=1.47
+patchright>=1.50
+playwright-stealth>=2.0
+python-dotenv>=1.0
+pytest>=8.0
